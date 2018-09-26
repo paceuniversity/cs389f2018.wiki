@@ -1,11 +1,11 @@
 Welcome to the cs389f2018 wiki!
 
-Team 1
+[Team1](https://github.com/paceuniversity/cs389f2018team1/wiki/)
 
-Team 2
+[Team2](https://github.com/paceuniversity/cs389f2018team2/wiki/)
 
-Team 3
+[Team3](https://github.com/paceuniversity/cs389f2018team3/wiki/)
 
-Team 4
+[Team4](https://github.com/paceuniversity/cs389f2018team4/wiki/)
 
-Team 5
+[Team5](https://github.com/paceuniversity/cs389f2018team5/wiki/)
